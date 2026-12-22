@@ -1,0 +1,4 @@
+model_key,display_name,hf_name,pooling,params_M,emb_dim,max_seq_len,load_time_s,train_embed_time_s,test_embed_time_s,total_embed_time_s,speed_texts_per_sec,peak_vram_mb,best_lambda,lr_train_time_s,accuracy,f1_macro,f1_weighted,roc_auc_ovr,silhouette_cos,calinski_harabasz,davies_bouldin
+rubert_tiny2,RuBERT-tiny2,cointegrated/rubert-tiny2,cls,29.19,312,2048,0.9,37.73,9.17,46.9,779.96,2363.5,1e-05,1.19,0.8138,0.5768,0.7784,0.8654,-0.0236,31.02,10.0292
+multilingual_e5_small,Multilingual E5-small,intfloat/multilingual-e5-small,mean,117.65,384,512,11.59,20.56,5.08,25.64,1426.52,374.3,1e-05,1.307,0.8153,0.5741,0.7782,0.8602,0.002,20.83,12.8325
+frida,FRIDA,ai-forever/FRIDA,cls,823.4,1536,512,21.12,391.84,98.47,490.32,74.6,2146.6,1e-05,1.769,0.8756,0.7302,0.8617,0.9276,0.4199,1285.76,1.9222
